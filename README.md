@@ -41,6 +41,7 @@
     - [Input-Process-Output (IPO)](#input-process-output-ipo)
     - [Kernighan's Law](#kernighans-law)
     - [Koomey's Law](#koomeys-law)
+    - [Kranz's Law](#kranzs-law)
     - [Linus's Law](#linuss-law)
     - [Metcalfe's Law](#metcalfes-law)
     - [Moore's Law](#moores-law)
@@ -425,6 +426,7 @@ In short, this cycle suggests that there is typically a burst of excitement arou
 See also:
 
 - [The Law of Leaky Abstractions](#the-law-of-leaky-abstractions)
+- [Kranz's Law](#kranzs-law)
 - [XKCD 1172](https://xkcd.com/1172/)
 
 ### Jevons' Paradox
@@ -502,6 +504,31 @@ See also:
 
 - [Moore's Law](#moores-law)
 - [Dennard Scaling](https://en.wikipedia.org/wiki/Dennard_scaling)
+
+### Kranz's Law
+
+[Kranz's Law](https://github.com/benchristel/benchristel.github.io/wiki/KranzsLaw)
+
+> Things eventually get used just for their inherent properties and effects, without regard for their intended purpose.
+>
+> (Ben Christel)
+
+Also known as 'Scrappy's Law', the law is named after Gene Kranz, the NASA flight director whose team kept the Apollo 13 crew alive by using hardware far outside its design intent - flying the lunar module as a lifeboat, and improvising a carbon dioxide scrubber adapter from onboard spares.
+
+Applied to software, this law suggests that an interface, tool or role will in time be used for whatever it happens to make possible, rather than for the purpose its documentation states. Once a capability is exposed, its designers have little control over the ends it serves, so the practical choice is between making a mechanism hard to repurpose and making it safe to repurpose.
+
+The law is superficially similar to [Hyrum's Law](#hyrums-law-the-law-of-implicit-interfaces), but the two make different claims. Hyrum's Law concerns reliance on behaviour that was never promised, whereas Kranz's Law concerns documented functionality being used for purposes other than the documented one.
+
+See also:
+
+- [Hyrum's Law](#hyrums-law-the-law-of-implicit-interfaces)
+- [The Law of the Instrument](#the-law-of-the-instrument)
+- [XKCD 1172](https://xkcd.com/1172/)
+
+Real-world examples:
+
+- [Unix signals](http://www.catb.org/esr/writings/taoup/html/ch07s02.html) - Ken Arnold recalls insisting that `SIGUSR1` and `SIGUSR2` be added to BSD, because programs were already hijacking signals such as `SIGSEGV` for inter-process communication, suppressing the core dumps those signals existed to produce.
+- [troff macros](http://www.catb.org/esr/writings/taoup/html/ch18s01.html) - Mike Lesk recalls that the `.AU` (author name) macro, intended as structural markup, was frequently invoked simply because it produced italics, after which its other effects caused trouble.
 
 ### Linus's Law
 

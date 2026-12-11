@@ -297,9 +297,13 @@ See also:
 
 ### Gall's Law
 
-[Gall's Law on Wikipedia](https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law)
+[Gall's Law in _General Systemantics_ (1975), page 71](https://books.google.com/books?id=eo9qAAAAMAAJ&pg=PA71)
 
-> A complex system that works is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works and cannot be patched up to make it work. You have to start over with a working simple system.
+> A complex system that works is invariably found to have evolved from a simple system that worked.
+>
+> The inverse proposition also appears to be true:
+>
+> A complex system designed from scratch never works and cannot be made to work. You have to start over, beginning with a working simple system.
 >
 > ([John Gall](https://en.wikipedia.org/wiki/John_Gall_(author)))
 

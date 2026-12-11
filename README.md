@@ -109,11 +109,11 @@ Laws can be opinions on inevitabilities in the world of software engineering, or
 
 [1% Rule on Wikipedia](https://en.wikipedia.org/wiki/1%25_rule_(Internet_culture))
 
-The 90-9-1 principle suggests that within an internet community such as a wiki, 90% of participants only consume content, 9% edit or modify content and 1% of participants add content.
+Participation in an online community is rarely spread evenly. The principle holds that of every hundred people, ninety read without contributing, nine make occasional edits to what others have written, and one writes most of what everyone else reads.
 
 Real-world examples:
 
-- A 2014 study of four digital health social networks found the top 1% created 73% of posts, the next 9% accounted for an average of ~25% and the remaining 90% accounted for an average of 2% ([Reference](https://www.jmir.org/2014/2/e33/))
+- Trevor van Mierlo's 2014 study of four digital health social networks tracked 63,990 people and 578,349 posts. The top 1% produced a weighted average of 74.7% of the content, the next 9% produced 24.0%, and the remaining 90% produced 1.3% ([Reference](https://www.jmir.org/2014/2/e33/))
 
 See Also:
 
@@ -217,9 +217,9 @@ See also:
 
 [Clarke's three laws on Wikipedia](https://en.wikipedia.org/wiki/Clarke's_three_laws)
 
-Arthur C. Clarke, an british science fiction writer, formulated three adages that are known as Clarke's three laws. The third law is the best known and most widely cited.  
+The British science fiction writer Arthur C. Clarke set out three adages about the limits of prediction. The first two appeared in his 1962 essay "Hazards of Prophecy", collected in _Profiles of the Future_; the third began as a 1968 letter to _Science_ and was folded into the essay's 1973 revision. The third is the one most people have heard.
 
-These so-called laws are:
+The laws are:
 
 - When a distinguished but elderly scientist states that something is possible, they are almost certainly right. When they state that something is impossible, they are very probably wrong.
 - The only way of discovering the limits of the possible is to venture a little way past them into the impossible.
@@ -343,7 +343,7 @@ See also:
 >
 > Robert J. Hanlon
 
-This principle suggests that actions resulting in a negative outcome were not a result of ill will. Instead the negative outcome is more likely attributed to those actions and/or the impact being not fully understood.
+When something goes wrong it is tempting to look for someone who meant it to. Carelessness, haste and a poor grasp of the consequences account for far more bad outcomes than malice does, and they are the first thing to check.
 
 ### Hick's Law (Hick-Hyman Law)
 
@@ -605,7 +605,7 @@ See also:
 > [(Donald Knuth)](https://twitter.com/realdonaldknuth?lang=en)
 
 
-However, _Premature Optimization_ can be defined (in less loaded terms) as optimizing before we know that we need to.
+Put less dramatically, an optimisation is premature when nothing has yet shown that it is needed. With no measurement pointing at the slow part of a system, effort goes wherever intuition suggests, which is rarely where the time is actually spent.
 
 ### Putt's Law
 
@@ -716,7 +716,7 @@ Real-world examples:
 >
 > _Abraham Maslow_
 
-In the context of computer programming, this law suggests that people tend to use tools that are familiar with, rather than the best possible tool. This over-reliance on a familiar tool is an anti-pattern referred to as 'the golden hammer'.
+Applied to software, the pull is towards the tool you already know rather than the one the problem calls for. The habit has a name in the anti-pattern literature: the golden hammer, where a favourite technology is made to answer every question put to it.
 
 See also:
 

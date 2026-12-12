@@ -86,6 +86,7 @@
     - [YAGNI](#yagni)
     - [The Fallacies of Distributed Computing](#the-fallacies-of-distributed-computing)
     - [The Principle of Least Astonishment](#the-principle-of-least-astonishment)
+    - [Wirth's Law](#wirths-law)
 - [Reading List](#reading-list)
 - [Online Resources](#online-resources)
 - [Podcast](#podcast)
@@ -1197,6 +1198,19 @@ Many examples are present in user interfaces, such as a 'pull down' gesture on a
 See also:
 
 - [Convention Over Configuration](#todo)
+
+### Wirth's Law
+
+[Wirth's Law on Wikipedia](https://en.wikipedia.org/wiki/Wirth%27s_law)
+
+> Software is getting slower more rapidly than hardware is becoming faster.
+
+Niklaus Wirth made the point in [A Plea for Lean Software](https://doi.org/10.1109/2.348001) (IEEE Computer, 1995): each faster machine arrives with software that spends the gain before the user sees it, so using a computer improves far less than the benchmarks suggest. Wirth credited the phrasing to Martin Reiser.
+
+See also:
+
+- [Moore's Law](#moores-law)
+- [Parkinson's Law](#parkinsons-law)
 
 ## Reading List
 

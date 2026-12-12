@@ -12,46 +12,78 @@ Leyes, Teorías, Principios y Patrones que los desarrolladores encontrarán úti
 
 * [Introducción](#introduccion)
 * [Leyes](#leyes)
+    * [Principio 90–9–1 (Regla del 1%)](#principio-9091-regla-del-1)
+    * [Regla 90–90](#regla-9090)
     * [Ley de Amdahl](#ley-de-amdahl)
+    * [La Teoría de las Ventanas Rotas](#la-teoria-de-las-ventanas-rotas)
     * [Ley de Brooks](#ley-de-brooks)
-    * [Ley de Conway](#ley-de-conways)
+    * [Teorema CAP (Teorema de Brewer)](#teorema-cap-teorema-de-brewer)
+    * [Las Tres Leyes de Clarke](#las-tres-leyes-de-clarke)
+    * [Ley de Conway](#ley-de-conway)
     * [Ley de Cunningham](#ley-de-cunningham)
-    * [Número de Dunbar](#numero-de-dunbar)
+    * [El Número de Dunbar](#el-numero-de-dunbar)
+    * [El Efecto Dunning-Kruger](#el-efecto-dunning-kruger)
+    * [La Ley de Fitts](#la-ley-de-fitts)
     * [Ley de Gall](#ley-de-gall)
-    * [Cuchilla de Hanlon](#cuchilla-de-hanlon)
+    * [La Ley de Goodhart](#la-ley-de-goodhart)
+    * [La Navaja de Hanlon](#la-navaja-de-hanlon)
+    * [La Ley de Hick (Ley de Hick-Hyman)](#la-ley-de-hick-ley-de-hick-hyman)
     * [Ley de Hofstadter](#ley-de-hofstadter)
     * [Ley de Hutber](#ley-de-hutber)
-    * [El Ciclo de Sobreexpectación y la Ley de Amara](#el-ciclo-de-sobreexpectacion-y-la-ley-de-amara)
+    * [El Ciclo de Sobreexpectación y La Ley de Amara](#el-ciclo-de-sobreexpectacion-y-la-ley-de-amara)
     * [Ley de Hyrum (La Ley de las Interfaces Implícitas)](#ley-de-hyrum-la-ley-de-las-interfaces-implicitas)
+    * [La Paradoja de Jevons](#la-paradoja-de-jevons)
+    * [Entrada-Proceso-Salida (IPO)](#entrada-proceso-salida-ipo)
+    * [La Ley de Kernighan](#la-ley-de-kernighan)
+    * [La Ley de Koomey](#la-ley-de-koomey)
+    * [La Ley de Linus](#la-ley-de-linus)
     * [Ley de Metcalfe](#ley-de-metcalfe)
     * [Ley de Moore](#ley-de-moore)
     * [Ley de Murphy / Ley de Sod](#ley-de-murphy--ley-de-sod)
+    * [La Navaja de Occam](#la-navaja-de-occam)
     * [Ley de Parkinson](#ley-de-parkinson)
     * [Efecto de Optimización Prematura](#efecto-de-optimizacion-prematura)
     * [Ley de Putt](#ley-de-putt)
-    * [Ley de Reed](#ley-de-reed)
+    * [La Ley de Reed](#la-ley-de-reed)
+    * [La Amarga Lección (The Bitter Lesson)](#la-amarga-leccion-the-bitter-lesson)
+    * [El Efecto Ringelmann](#el-efecto-ringelmann)
     * [Ley de Conservación de Complejidad (Ley de Tesler)](#ley-de-conservacion-de-complejidad-ley-de-tesler)
-    * [Ley de Abstracciones Permeables](#ley-de-abstracciones-permeables)
+    * [La Ley de Deméter](#la-ley-de-demeter)
+    * [Ley de las Abstracciones Permeables](#ley-de-las-abstracciones-permeables)
+    * [La Ley del Instrumento](#la-ley-del-instrumento)
     * [Ley de la Trivialidad](#ley-de-la-trivialidad)
     * [Filosofía Unix](#filosofia-unix)
+    * [La Regla del Scout](#la-regla-del-scout)
+    * [El Efecto del Segundo Sistema](#el-efecto-del-segundo-sistema)
     * [El Modelo Spotify](#el-modelo-spotify)
+    * [La Regla de las Dos Pizzas](#la-regla-de-las-dos-pizzas)
+    * [La Ley de Twyman](#la-ley-de-twyman)
     * [Ley de Wadler](#ley-de-wadler)
+    * [La Ley de Wheaton](#la-ley-de-wheaton)
 * [Principios](#principios)
+    * [Todos los Modelos Están Equivocados (Ley de George Box)](#todos-los-modelos-estan-equivocados-ley-de-george-box)
+    * [La Valla de Chesterton (Chesterton's Fence)](#la-valla-de-chesterton-chestertons-fence)
+    * [El Principio de Kerckhoffs](#el-principio-de-kerckhoffs)
+    * [El Efecto del Mar Muerto](#el-efecto-del-mar-muerto)
     * [El Principio de Dilbert](#el-principio-de-dilbert)
     * [El Principio de Pareto (La Regla 80/20)](#el-principio-de-pareto-la-regla-8020)
+    * [El Principio de Shirky](#el-principio-de-shirky)
+    * [El Loro Estocástico (The Stochastic Parrot)](#el-loro-estocastico-the-stochastic-parrot)
     * [El Principio de Peter](#el-principio-de-peter)
-    * [El Principio de la Robustez (Ley de Postel)](#el-principio-de-la-robustez-ley-de-postel)
+    * [El Principio de Robustez (Ley de Postel)](#el-principio-de-robustez-ley-de-postel)
     * [SOLID](#solid)
-    * [El Principio de Única Responsabilidad](#el-principio-de-unica-responsabilidad)
-    * [El Principio Abierto/Cerrado](#el-principio-abierto-cerrado)
-    * [El Principio de Sustitución de Liskov](#el-principio-de-sustitucion-de-liskov)
-    * [El Principio de Segregación de Interfaz](#el-principio-de-segregacion-de-interfaz)
-    * [El Principio de Inversión de Dependencia](#el-principio-de-inversion-de-dependencia)
-    * [El Principio DRY](#el-principio-dry)
-    * [El Principio KISS](#el-principio-kiss)
+    * [Principio de Responsabilidad Única](#principio-de-responsabilidad-unica)
+    * [Principio de Abierto/Cerrado](#principio-de-abiertocerrado)
+    * [Principio de Sustitución de Liskov](#principio-de-sustitucion-de-liskov)
+    * [Principio de Segregación de Interfaces](#principio-de-segregacion-de-interfaces)
+    * [Principio de Inversión de Dependencia](#principio-de-inversion-de-dependencia)
+    * [Principio DRY](#principio-dry)
+    * [Principio KISS](#principio-kiss)
     * [YAGNI](#yagni)
+    * [Las Falacias de la Computación Distribuida](#las-falacias-de-la-computacion-distribuida)
+    * [El Principio de la Mínima Sorpresa](#el-principio-de-la-minima-sorpresa)
 * [Lista de Lectura](#lista-de-lectura)
-* [POR-HACER](#por-hacer)
+* [Por Hacer](#por-hacer)
 
 <!-- vim-markdown-toc -->
 
@@ -64,6 +96,33 @@ Hay montones de leyes que la gente discute cuando habla sobre desarrollo. Este r
 ## Leyes
 
 ¡Y aquí vamos!
+
+### Principio 90–9–1 (Regla del 1%)
+
+[Regla del 1% en Wikipedia (inglés)](https://en.wikipedia.org/wiki/1%25_rule_(Internet_culture))
+
+El Principio 90-9-1 sugiere que dentro de una comunidad de internet, como un wiki, el 90% de los participantes solo consume contenido, el 9% edita o modifica contenido y el 1% de los participantes añade contenido.
+
+Ejemplos del Mundo-Real:
+
+- Un estudio de 2014 sobre cuatro redes sociales digitales de salud encontró que el 1% más activo creó el 73% de las publicaciones, el siguiente 9% representó de media alrededor del 25% y el 90% restante representó de media un 2% ([Referencia (en inglés)](https://www.jmir.org/2014/2/e33/))
+
+Vea también:
+
+- [El Principio de Pareto (La Regla 80/20)](#el-principio-de-pareto-la-regla-8020)
+
+### Regla 90–90
+
+[Regla 90-90 en Wikipedia (inglés)](https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule)
+
+> El primer 90 por ciento del código consume el primer 90 por ciento del tiempo de desarrollo. El 10 por ciento restante del código consume el otro 90 por ciento del tiempo de desarrollo.
+
+Una reinterpretación irónica del [Principio de Pareto (o Regla 80-20)](#el-principio-de-pareto-la-regla-8020) que pone de relieve los retos reales de completar el trabajo de ingeniería. Este sentimiento también se hace eco en la [Ley de Hofstadter](#ley-de-hofstadter).
+
+Vea también:
+
+- [Ley de Hofstadter](#ley-de-hofstadter)
+- [El Principio de Pareto (La Regla 80/20)](#el-principio-de-pareto-la-regla-8020)
 
 ### Ley de Amdahl
 
@@ -88,6 +147,21 @@ Vea también:
 - [Ley de Brooks](#ley-de-brooks)
 - [Ley de Moore](#ley-de-moore)
 
+### La Teoría de las Ventanas Rotas
+
+[La Teoría de las Ventanas Rotas en Wikipedia](https://es.wikipedia.org/wiki/Teor%C3%ADa_de_las_ventanas_rotas)
+
+La Teoría de las Ventanas Rotas sugiere que las señales visibles de criminalidad (o la falta de cuidado de un entorno) llevan a delitos posteriores y más graves (o a un mayor deterioro del entorno).
+
+Esta teoría se ha aplicado al desarrollo de software, sugiriendo que el código de mala calidad (o la [Deuda Técnica](#por-hacer)) puede llevar a que los esfuerzos por mejorar la calidad se perciban como ignorados o infravalorados, lo que a su vez conduce a más código de mala calidad. Este efecto se propaga en cascada, provocando una gran disminución de la calidad con el tiempo.
+
+Vea también:
+
+- [Deuda Técnica](#por-hacer)
+- [The Pragmatic Programming: Software Entropy (en inglés)](https://flylib.com/books/en/1.315.1.15/1/)
+- [Coding Horror: The Broken Window Theory (en inglés)](https://blog.codinghorror.com/the-broken-window-theory/)
+- [OpenSource: Joy of Programming - The Broken Window Theory (en inglés)](https://opensourceforu.com/2011/05/joy-of-programming-broken-window-theory/)
+
 ### Ley de Brooks
 
 [Ley de Brooks en Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Brooks)
@@ -104,6 +178,42 @@ Vea también:
 
 - [Marcha de la Muerte](#todo)
 - [Lista de Lectura: El Mítico Hombre Mes](#reading-list)
+
+### Teorema CAP (Teorema de Brewer)
+
+El Teorema CAP (definido por Eric Brewer) establece que, para un almacén de datos distribuido, solo se pueden garantizar (como mucho) dos de las tres garantías siguientes:
+
+- Consistencia: al leer datos, toda petición recibe los datos _más recientes_ o se devuelve un error
+- Disponibilidad: al leer datos, toda petición recibe _una respuesta sin error_, sin la garantía de que sean los datos _más recientes_
+- Tolerancia a particiones: cuando falla un número arbitrario de comunicaciones de red entre nodos, el sistema continúa operando como se espera
+
+El núcleo del razonamiento es el siguiente. Es imposible garantizar que no se produzca una partición de red (véanse [Las Falacias de la Computación Distribuida](#las-falacias-de-la-computacion-distribuida)). Por lo tanto, en caso de partición se puede cancelar la operación (aumentando la consistencia y reduciendo la disponibilidad) o continuar (aumentando la disponibilidad pero reduciendo la consistencia).
+
+El nombre proviene de las iniciales de las garantías (Consistencia, Disponibilidad, Tolerancia a particiones, del inglés _Consistency, Availability, Partition Tolerance_). Nótese que es muy importante saber que esto _no_ se relaciona con [_ACID_](#por-hacer), que tiene una definición diferente de consistencia. Más recientemente se ha desarrollado el teorema [PACELC](#por-hacer), que añade restricciones sobre latencia y consistencia cuando la red _no_ está particionada (es decir, cuando el sistema opera con normalidad).
+
+La mayoría de las plataformas modernas de bases de datos reconocen implícitamente este teorema ofreciendo al usuario de la base de datos la opción de elegir entre una operación de alta disponibilidad (que podría incluir una 'lectura sucia') o una operación de alta consistencia (por ejemplo, una 'escritura confirmada por quórum').
+
+Ejemplos del Mundo-Real:
+
+- [Inside Google Cloud Spanner and the CAP Theorem (en inglés)](https://cloud.google.com/blog/products/gcp/inside-cloud-spanner-and-the-cap-theorem) - Entra en detalle en cómo funciona Cloud Spanner, que a primera vista parece una plataforma que ofrece _todas_ las garantías de CAP, pero que bajo el capó es esencialmente un sistema CP.
+
+Vea también:
+
+- [ACID](#por-hacer)
+- [Las Falacias de la Computación Distribuida](#las-falacias-de-la-computacion-distribuida)
+- [PACELC](#por-hacer)
+
+### Las Tres Leyes de Clarke
+
+[Las Tres Leyes de Clarke en Wikipedia](https://es.wikipedia.org/wiki/Leyes_de_Clarke)
+
+Arthur C. Clarke, escritor británico de ciencia ficción, formuló tres adagios que se conocen como las tres leyes de Clarke. La tercera ley es la más conocida y la más citada.
+
+Estas llamadas leyes son:
+
+- Cuando un científico distinguido pero anciano afirma que algo es posible, casi con seguridad acierta. Cuando afirma que algo es imposible, muy probablemente se equivoca.
+- La única forma de descubrir los límites de lo posible es aventurarse un poco más allá de ellos, hacia lo imposible.
+- Cualquier tecnología suficientemente avanzada es indistinguible de la magia.
 
 ### Ley de Conway
 
@@ -140,6 +250,36 @@ Vea también:
 
 - [Ley de Conway](#ley-de-conway)
 
+### El Efecto Dunning-Kruger
+
+[El Efecto Dunning-Kruger en Wikipedia](https://es.wikipedia.org/wiki/Efecto_Dunning-Kruger)
+
+> Si eres incompetente, no puedes saber que eres incompetente... Las habilidades que necesitas para producir una respuesta correcta son exactamente las habilidades que necesitas para reconocer cuál es una respuesta correcta.
+>
+> ([David Dunning (en inglés)](https://en.wikipedia.org/wiki/David_Dunning))
+
+El efecto Dunning-Kruger es un sesgo cognitivo teórico descrito por David Dunning y Justin Kruger en un estudio y artículo psicológico de 1999. El estudio sugiere que las personas con un nivel bajo de habilidad en una tarea tienden a sobrestimar su capacidad en esa tarea. La razón propuesta para este sesgo es que se requiere una _conciencia_ suficiente de la complejidad de un problema o dominio para que una persona pueda hacerse una opinión informada sobre su capacidad para trabajar en ese dominio.
+
+El efecto Dunning-Kruger se ha usado en ocasiones para describir un efecto relacionado, aunque no necesariamente implícito, que podría describirse como: "cuanto menos entiende una persona un dominio, más probable es que crea que puede resolver con facilidad los problemas de ese dominio, porque es más probable que perciba el dominio como _simple_". Este efecto más general es muy relevante en tecnología: sugeriría que las personas menos familiarizadas con un dominio, como miembros del equipo no técnicos o con menos experiencia, son más propensas a _subestimar_ el esfuerzo necesario para resolver un problema en ese ámbito.
+
+A medida que crece la comprensión y la experiencia de una persona en un dominio, bien puede encontrarse con otro efecto: la tendencia a _sobreestimar_ la capacidad de _otros_ o a _subestimar_ la propia, por haber llegado a ser muy experimentada en el dominio. En todos los casos estos efectos son _sesgos cognitivos_. Como con cualquier sesgo, saber que puede estar presente suele ser suficiente para ayudar a evitar sus problemas — cuando hay conciencia de un sesgo, pueden incluirse más aportaciones y opiniones para intentar eliminarlo. Un sesgo estrechamente relacionado es la [superioridad ilusoria](https://es.wikipedia.org/wiki/Superioridad_ilusoria).
+
+### La Ley de Fitts
+
+[La Ley de Fitts en Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Fitts)
+
+La Ley de Fitts predice que el tiempo necesario para desplazarse hasta una zona objetivo es una función de la distancia al objetivo dividida por la anchura del objetivo.
+
+![Diagrama: Ley de Fitts, mostrando la distancia D a un objetivo y la anchura W de ese objetivo](./images/fitts-law.svg)
+
+Las consecuencias de esta ley indican que, al diseñar UX o UI, los elementos interactivos deberían ser tan grandes como sea posible y la distancia entre la zona de atención del usuario y el elemento interactivo tan pequeña como sea posible. Esto tiene consecuencias en el diseño, como agrupar cerca unas de otras las tareas que se usan juntas habitualmente.
+
+También formaliza el concepto de 'esquinas mágicas', las esquinas de la pantalla a las que un usuario puede 'barrer' el ratón para alcanzarlas fácilmente — y donde pueden situarse elementos clave de la interfaz. El botón de inicio de Windows está en una esquina mágica, lo que facilita su selección y, como contraste interesante, el botón de 'cerrar ventana' de macOS _no_ está en una esquina mágica, lo que dificulta pulsarlo por error.
+
+Vea también:
+
+- [The information capacity of the human motor system in controlling the amplitude of movement (en inglés)](https://www.semanticscholar.org/paper/The-information-capacity-of-the-human-motor-system-Fitts/634c9fde5f1c411e4487658ac738dcf18d98ea8d)
+
 ### Ley de Gall
 
 [Ley de Gall en Wikipedia (inglés)](https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law)
@@ -157,6 +297,32 @@ Vea también:
 
 - [KISS (Keep It Simple, Stupid)](#el-principio-kiss)
 
+### La Ley de Goodhart
+
+[La Ley de Goodhart en Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Goodhart)
+
+> Toda regularidad estadística observada tenderá a colapsar cuando se ejerza presión sobre ella con fines de control.
+>
+> _Charles Goodhart_
+
+También se cita habitualmente como:
+
+> Cuando una medida se convierte en objetivo, deja de ser una buena medida.
+>
+> _Marilyn Strathern_
+
+La ley establece que las optimizaciones dirigidas por medidas pueden llevar a la devaluación del propio resultado de la medición. Un conjunto de medidas excesivamente selectivo ([KPIs](https://es.wikipedia.org/wiki/Indicador_clave_de_rendimiento)) aplicado a ciegas a un proceso produce un efecto distorsionado. La gente tiende a optimizar localmente "jugando" con el sistema para satisfacer métricas concretas, en lugar de prestar atención al resultado holístico de sus acciones.
+
+Ejemplos del Mundo-Real:
+
+- Las pruebas sin aserciones satisfacen la expectativa de cobertura de código, a pesar de que la intención de la métrica era crear software bien testeado.
+- La puntuación de rendimiento de los desarrolladores medida por el número de líneas enviadas lleva a una base de código injustificadamente hinchada.
+
+Vea también:
+
+- [Goodhart's Law: How Measuring The Wrong Things Drive Immoral Behaviour (en inglés)](https://coffeeandjunk.com/goodharts-campbells-law/)
+- [Dilbert sobre el software sin errores (en inglés)](https://web.archive.org/web/20220101185323/https://dilbert.com/strip/1995-11-13)
+
 ### La Navaja de Hanlon
 
 [La Navaja de Hanlon en Wikipedia](https://es.wikipedia.org/wiki/Principio_de_Hanlon)
@@ -166,6 +332,28 @@ Vea también:
 > Robert J. Hanlon
 
 Este principio sugiere que las acciones resultantes en un resultado negativo no fueron resultado de una mala intención. En su lugar el resultado negativo es mejor atribuído a que esas acciones y/o el impacto no fueron completamente entendidos.
+
+### La Ley de Hick (Ley de Hick-Hyman)
+
+[La Ley de Hick en Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Hick)
+
+> El tiempo de decisión crece logarítmicamente con el número de opciones entre las que se puede elegir.
+>
+> William Edmund Hick y Ray Hyman
+
+En la ecuación siguiente, `T` es el tiempo para tomar una decisión, `n` es el número de opciones y `b` es una constante que se determina mediante el análisis de los datos.
+
+![Ecuación: T es igual a b multiplicado por el logaritmo en base dos de n más uno](./images/hicks-law.svg)
+
+Esta ley solo se aplica cuando el número de opciones está _ordenado_, por ejemplo, alfabéticamente. Esto está implícito en el logaritmo en base dos — que implica que quien decide realiza en esencia una _búsqueda binaria_. Si las opciones no están bien ordenadas, los experimentos muestran que el tiempo necesario crece de forma lineal.
+
+Esto tiene un impacto significativo en el diseño de interfaces de usuario: garantizar que los usuarios puedan buscar fácilmente entre las opciones conduce a decisiones más rápidas.
+
+También se ha mostrado una correlación en la Ley de Hick entre el CI y el tiempo de reacción, como se recoge en [Speed of Information Processing: Developmental Change and Links to Intelligence (en inglés)](https://www.sciencedirect.com/science/article/pii/S0022440599000369).
+
+Vea también:
+
+- [La Ley de Fitts](#la-ley-de-fitts)
 
 ### Ley de Hofstadter
 
@@ -230,6 +418,100 @@ Vea también:
 - [XKCD 1172](https://xkcd.com/1172/)
 
 
+### La Paradoja de Jevons
+
+[La Paradoja de Jevons en Wikipedia](https://es.wikipedia.org/wiki/Paradoja_de_Jevons)
+
+> Es totalmente una confusión de ideas suponer que el uso económico del combustible equivale a un consumo reducido. Muy al contrario es la verdad.
+>
+> _William Stanley Jevons (1865)_
+
+Llamada así por el economista William Stanley Jevons, quien observó en 1865 que las mejoras en la eficiencia de los motores de carbón llevaron a un consumo de carbón *mayor*, no menor. Los motores más eficientes hicieron que el carbón resultara económicamente atractivo para más aplicaciones, elevando la demanda global.
+
+En software y tecnología:
+
+- Las CPUs más rápidas permiten software más intensivo en recursos
+- Los mejores algoritmos de compresión llevan a enviar ficheros más grandes
+- Las redes más rápidas dan como resultado páginas web más pesadas
+
+La paradoja sugiere que las ganancias de eficiencia no reducen el uso de recursos, sino que de hecho pueden llevar con el tiempo a un consumo mayor. La [Ley de Wirth](https://es.wikipedia.org/wiki/Ley_de_Wirth) y la [Ley de Andy y Bill (en inglés)](https://en.wikipedia.org/wiki/Andy_and_Bill%27s_law) son también ejemplos de la Paradoja de Jevons aplicada a la computación.
+
+Vea también:
+
+- [Ley de Moore](#ley-de-moore)
+- [La Ley de Koomey](#la-ley-de-koomey)
+
+### Entrada-Proceso-Salida (IPO)
+
+[Entrada-Proceso-Salida en Wikipedia (inglés)](https://en.wikipedia.org/wiki/IPO_model)
+
+Los sistemas pueden ser increíblemente complejos, pero normalmente pueden descomponerse en partes más pequeñas que siguen un patrón simple:
+
+1. Se proporciona una entrada
+2. Se realiza algún tipo de procesamiento o transformación
+3. Se devuelve una salida
+
+Una función de ordenación de un lenguaje o sistema de programación podría ser el ejemplo clásico del patrón IPO, donde una entrada arbitraria se ordena según un predicado y se devuelve. Un servidor web podría modelarse como un sistema IPO, donde las peticiones HTTP se transforman en respuestas HTTP. Un sistema de IA generativa altamente complejo podría modelarse igualmente de esta manera, con la entrada del usuario atravesando un modelo complejo y generándose una respuesta.
+
+El patrón IPO está presente, con distintas formas, en casi todos los dominios tecnológicos: desde los lenguajes de [programación funcional](https://es.wikipedia.org/wiki/Programaci%C3%B3n_funcional), que siguen explícitamente patrones IPO, hasta la [Filosofía Unix](#filosofia-unix), que sugiere que pueden construirse sistemas altamente complejos encadenando muchos programas IPO simples.
+
+Vea también:
+
+- [Filosofía Unix](#filosofia-unix)
+
+### La Ley de Kernighan
+
+> Depurar es dos veces más difícil que escribir el código en primer lugar. Por lo tanto, si se escribe el código con la mayor inteligencia posible, por definición no se es lo suficientemente inteligente para depurarlo.
+>
+> (Brian Kernighan)
+
+La Ley de Kernighan debe su nombre a [Brian Kernighan](https://es.wikipedia.org/wiki/Brian_Kernighan) y deriva de una cita del libro de Kernighan y Plauger [The Elements of Programming Style (en inglés)](https://en.wikipedia.org/wiki/The_Elements_of_Programming_Style):
+
+> Todo el mundo sabe que depurar es dos veces más difícil que escribir un programa en primer lugar. Así que, si eres tan listo como puedes ser cuando lo escribes, ¿cómo vas a poder depurarlo alguna vez?
+
+Aunque hiperbólica, la Ley de Kernighan argumenta que debe preferirse el código simple al código complejo, porque depurar los problemas que surjan en el código complejo puede ser costoso o incluso inviable.
+
+Vea también:
+
+- [El Principio KISS](#principio-kiss)
+- [Filosofía Unix](#filosofia-unix)
+- [La Navaja de Occam](#la-navaja-de-occam)
+
+### La Ley de Koomey
+
+[La Ley de Koomey en Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Koomey)
+
+> ...con una carga de computación fija, la cantidad de batería necesaria se reducirá a la mitad cada año y medio.
+>
+> (Jonathan Koomey)
+
+En 2010 el profesor Jonathan Koomey descubrió que la tendencia en el número de computaciones por julio de energía disipada había sido notablemente estable. Esta tendencia se conoció como la Ley de Koomey: la cantidad de batería necesaria para una carga de computación dada se reduciría a la mitad cada 2,5 años.
+
+Koomey realizó un análisis posterior en 2010 y encontró que esta tendencia se había ralentizado, de forma similar a como se había ralentizado la [Ley de Moore](#ley-de-moore). Esto parecía relacionarse con las limitaciones sobre lo pequeños que pueden fabricarse los transistores, así como con el [escalado de Dennard (en inglés)](https://en.wikipedia.org/wiki/Dennard_scaling).
+
+Vea también:
+
+- [Ley de Moore](#ley-de-moore)
+- [Escalado de Dennard (en inglés)](https://en.wikipedia.org/wiki/Dennard_scaling)
+
+### La Ley de Linus
+
+[La Ley de Linus en Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Linus)
+
+> Con el suficiente número de ojos, todos los errores son triviales.
+>
+> _Eric S. Raymond_
+
+Esta ley establece simplemente que cuantas más personas pueden ver un problema, mayor es la probabilidad de que alguien ya lo haya visto y resuelto antes, o algo muy similar.
+
+Aunque originalmente se usó para describir el valor de los modelos de código abierto para los proyectos, puede aceptarse para cualquier tipo de proyecto de software. También puede extenderse a los procesos — más revisiones de código, más análisis estático y procesos de prueba multidisciplinares hacen los problemas más visibles y fáciles de identificar.
+
+Una formulación más formal puede ser:
+
+> Dada una base suficientemente grande de beta-testers y co-desarrolladores, casi todo problema se caracterizará rápidamente y podrá ser resuelto por alguien que haya encontrado antes un problema similar.
+
+Esta ley fue nombrada en honor a [Linus Torvalds](https://es.wikipedia.org/wiki/Linus_Torvalds) en el libro de Eric S. Raymond "[La Catedral y el Bazar](https://es.wikipedia.org/wiki/La_catedral_y_el_bazar)".
+
 ### Ley de Metcalfe
 
 [Ley de Metcalfe en Wikipedia (inglés)](https://en.wikipedia.org/wiki/Metcalfe's_law)
@@ -268,6 +550,22 @@ Vea también:
 
 - [Sesgo de Confirmación](#por-hacer)
 - [Sesgo de Selección](#por-hacer)
+
+### La Navaja de Occam
+
+[La Navaja de Occam en Wikipedia](https://es.wikipedia.org/wiki/Navaja_de_Ockham)
+
+> Las entidades no deben multiplicarse sin necesidad.
+>
+> Guillermo de Ockham
+
+La navaja de Occam dice que, entre varias soluciones posibles, la más probable es la que tiene el menor número de conceptos y suposiciones. Esta solución es la más simple y resuelve únicamente el problema dado, sin introducir complejidad accidental ni posibles consecuencias negativas.
+
+Vea también:
+
+- [YAGNI](#yagni)
+- [No Silver Bullet: complejidad accidental y esencial (en inglés)](https://en.wikipedia.org/wiki/No_Silver_Bullet)
+- [Lean Software Development: Eliminate Waste (en inglés)](https://en.wikipedia.org/wiki/Lean_software_development#Eliminate_waste)
 
 ### Ley de Parkinson
 
@@ -327,6 +625,28 @@ See also:
 - [La Ley de Metcalfe's Law](#metcalfes-law)
 - [Número de Dunbar](#numero-de-dunbar)
 
+### La Amarga Lección (The Bitter Lesson)
+
+[La Amarga Lección, de Richard S. Sutton (en inglés)](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
+
+> La mayor lección que puede extraerse de 70 años de investigación en IA es que los métodos generales que aprovechan la computación son en última instancia los más efectivos, y por un gran margen.
+>
+> Richard S. Sutton (2019)
+
+La "Amarga Lección", enunciada por [Richard S. Sutton](https://es.wikipedia.org/wiki/Richard_S._Sutton), dice que la escala (tanto en datos como en capacidad de computación) ha impulsado los avances más significativos de la investigación en IA, más que las sutilezas de los propios métodos de investigación.
+
+A continuación sugiere que esto indica que debería dejarse de intentar construir modelos simplificados (o incluso complejos) de la mente, ya que la historia ha mostrado que, a largo plazo, estos siempre han acabado en fracaso comparados con (por ejemplo) escalar la capacidad de las redes neuronales y aplicar métodos existentes como la convolución.
+
+### El Efecto Ringelmann
+
+[El Efecto Ringelmann en Wikipedia](https://es.wikipedia.org/wiki/Efecto_Ringelmann)
+
+El Efecto Ringelmann es la tendencia de un individuo a volverse cada vez más ineficiente a medida que más personas participan en una tarea. En otras palabras, cuantos más individuos se añaden a un equipo, más disminuye el rendimiento individual medio. Se cree que hay múltiples causas en juego, incluida la pérdida de motivación (la "[pereza social](https://es.wikipedia.org/wiki/Pereza_social)", en inglés _social loafing_) y los desafíos relacionados con la coordinación.
+
+Vea también:
+
+- [Ley de Brooks](#ley-de-brooks)
+
 ### Ley de Conservación de Complejidad (Ley de Tesler)
 
 [La Ley de Conservación de Complejidad en Wikipedia (inglés)](https://en.wikipedia.org/wiki/Law_of_conservation_of_complexity)
@@ -336,6 +656,18 @@ Esta ley establece que hay una cierta cantidad de complejidad en un sistema la c
 Cierta complejidad en un sistema puede ser 'involuntaria'. Es consecuencia de una estructura deficiente, errores o tan solo un mal modelo de un problema a resolver. La complejidad involuntaria puede ser reducida (o eliminada). Sin embargo, cierta complejidad es 'intrínseca' como consecuencia de la complejidad inherente de un problema que se está resolviendo. Esta complejidad puede ser desplazada, pero no eliminada.
 
 Un elemento interesate de esta ley es la sugerencia de que incluso simplificando el sistema entero, la complejidad intrínseca no se reduce, esta se _desplaza hacia el usuario_, el cuál debe comportarse de una forma compleja.
+
+### La Ley de Deméter
+
+[La Ley de Deméter en Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Demeter)
+
+> No hables con extraños.
+
+La Ley de Deméter, también conocida como "El Principio de Mínimo Conocimiento", es un principio de diseño de software, especialmente relevante en lenguajes orientados a objetos.
+
+Establece que una unidad de software solo debería comunicarse con sus colaboradores inmediatos. Un objeto `A` con una referencia al objeto `B` puede llamar a sus métodos, pero si `B` tiene una referencia al objeto `C`, `A` no debería llamar a los métodos de `C`. Así, si `C` tiene un método `doThing()`, `A` no debería invocarlo directamente; `B.getC().doThis()`.
+
+Seguir este principio limita el alcance de los cambios, haciéndolos más fáciles y seguros en el futuro.
 
 ### Ley de las Abstracciones Permeables
 
@@ -361,6 +693,25 @@ Ejemplos del Mundo-Real:
 
 - [Inicio lento en Photoshop (inglés)](https://forums.adobe.com/thread/376152) - un problema que encontré en el pasado. Photoshop podría tener un inicio lento, algunas veces tomando incluso minutos. Parece que el problema fue debido a que al inicio lee cierta información sobre la impresora por defecto. Sin embargo, si la impresora está en red, esto puede tomar mucho tiempo. La _abstracción_ de una impresora en red siendo presentada al sistema de forma similar a una impresora local causó un problema para usuarios en situaciones de conectividad de red deficiente.
 
+### La Ley del Instrumento
+
+[La Ley del Instrumento en Wikipedia (inglés)](https://en.wikipedia.org/wiki/Law_of_the_instrument)
+
+> Yo lo llamo la ley del instrumento, y puede formularse como sigue: dale un martillo a un niño pequeño y descubrirá que todo lo que encuentra necesita ser golpeado.
+>
+> _Abraham Kaplan_
+
+> Si lo único que tienes es un martillo, todo parece un clavo.
+>
+> _Abraham Maslow_
+
+En el contexto de la programación, esta ley sugiere que la gente tiende a usar las herramientas con las que está familiarizada, en lugar de la mejor herramienta posible. Esta dependencia excesiva de una herramienta familiar es un antipatrón denominado 'el martillo dorado'.
+
+Vea también:
+
+- [Avoiding the law of the instrument (en inglés)](https://web.archive.org/web/20210224172007/https://josemdev.com/avoiding-the-law-of-the-instrument/)
+- [Anti-Pattern - The Golden Hammer (en inglés)](https://archive.org/details/antipatternsrefa0000unse/page/111/mode/2up)
+
 ### Ley de la Trivialidad
 
 [Ley de la Trivialidad en Wikipedia (inglés)](https://en.wikipedia.org/wiki/Law_of_triviality)
@@ -379,6 +730,49 @@ La Filosofía Unix es que los componentes de software debe ser pequeños y enfoc
 
 Prácticas modernas como 'Arquitectura de Microservicios' pueden ser pensadas como una aplicación de esta ley, donde los servicios son pequeños, enfocados y hacen una cosa específica, permitiendo componer comportamientos más complejos compuestos de bloques de construcción simples.
 
+### La Regla del Scout
+
+[La Regla del Scout en O'Reilly (en inglés)](https://www.oreilly.com/library/view/97-things-every/9780596809515/ch08.html)
+
+> Deja siempre el código mejor de como lo encontraste.
+>
+> (Robert C. Martin (Uncle Bob))
+
+Basada en la "Regla del Scout", que es "deja siempre el campamento más limpio de como lo encontraste", la Regla del Scout en programación es simplemente "deja siempre el código más limpio de como lo encontraste".
+
+Esta regla se introdujo en el primer capítulo del libro [Clean Code](https://www.goodreads.com/book/show/3735293-clean-code) de Bob Martin. La regla sugiere que los desarrolladores deberían realizar 'refactorización optimista', es decir, esforzarse en mejorar la calidad global del código en el que se trabaja. Si se ve un fallo, intentar corregirlo o limpiarlo. Sin embargo, al hacer cambios en código que parece incorrecto, puede valer la pena recordar ¡[La Valla de Chesterton (Chesterton's Fence)](#la-valla-de-chesterton-chestertons-fence)!
+
+Vea también:
+
+- [Lista de Lectura: Clean Code](#lista-de-lectura)
+- [La Valla de Chesterton (Chesterton's Fence)](#la-valla-de-chesterton-chestertons-fence)
+- [La Teoría de las Ventanas Rotas](#la-teoria-de-las-ventanas-rotas)
+
+### El Efecto del Segundo Sistema
+
+[El Efecto del Segundo Sistema en Wikipedia (inglés)](https://en.wikipedia.org/wiki/Second-system_effect)
+
+[El Efecto del Segundo Sistema en _El Mítico Hombre-Mes_ (en inglés)](https://pages.cs.wisc.edu/~param/quotes/man-month.html)
+
+> El segundo sistema es el más peligroso que una persona diseña jamás.
+>
+> (Frederick P. Brooks Jr.)
+
+El Efecto del Segundo Sistema describe la tendencia a que a un primer sistema exitoso le siga un segundo sistema sobreingenierizado o hinchado. Frederick P. Brooks Jr. introdujo la expresión en _El Mítico Hombre-Mes_, donde argumentaba que un primer sistema suele construirse de forma conservadora porque sus diseñadores aún están aprendiendo y proceden con cautela.
+
+Tras ese éxito inicial, las ideas aplazadas y la confianza crecida pueden hacer el segundo sistema más ambicioso. Esto es relevante para las reescrituras, los grandes proyectos de "versión 2" y las reconstrucciones de plataformas: un sistema de reemplazo puede ser útil cuando la primera versión ya ha enseñado al equipo cuál es el problema real, pero también puede volverse más difícil de construir, entender y mantener si intenta resolver de golpe demasiadas necesidades futuras especulativas.
+
+Vea también:
+
+- [Ley de Brooks](#ley-de-brooks)
+- [Ley de Gall](#ley-de-gall)
+- [El Principio KISS](#principio-kiss)
+- [YAGNI](#yagni)
+
+Ejemplos del Mundo-Real:
+
+- [OS/360](https://es.wikipedia.org/wiki/OS/360) - Brooks usó el OS/360 de IBM como ejemplo clave del Efecto del Segundo Sistema en _El Mítico Hombre-Mes_, contrastando su ambicioso alcance con los sistemas operativos anteriores y más simples de IBM.
+
 ### El Modelo Spotify
 
 [El Modelo Spotify en Spotify Labs (inglés)](https://labs.spotify.com/2014/03/27/spotify-engineering-culture-part-1/)
@@ -386,6 +780,30 @@ Prácticas modernas como 'Arquitectura de Microservicios' pueden ser pensadas co
 El Modelo Spotify es un enfoque a una estructura de organización la cual ha sido popularizada por 'Spotify'. En este modelo, los equipos son organizados alrededor de características en lugar de tecnologías.
 
 El Modelo Spotify también popularizó los conceptos de Tribus, Gremios y Capítulos, los cuales son otros componentes de su estructura de organización.
+
+### La Regla de las Dos Pizzas
+
+> Si un equipo no puede alimentarse con dos pizzas, es demasiado grande.
+>
+> (Jeff Bezos)
+
+Esta regla sugiere que, independientemente del tamaño de la empresa, los equipos deberían ser lo suficientemente pequeños como para poder alimentarse con dos pizzas. Atribuida a Jeff Bezos y a Amazon, esta creencia sugiere que los equipos grandes son inherentemente ineficientes. Lo apoya el hecho de que, a medida que el tamaño del equipo crece linealmente, los enlaces entre personas crecen cuadráticamente; por tanto, el coste de coordinarse y comunicarse también crece cuadráticamente. Si ese coste de coordinación es esencialmente sobrecarga, entonces deberían preferirse los equipos pequeños.
+
+El número de enlaces entre personas puede expresarse como `n(n-1)/2`, donde n = número de personas.
+
+![Diagrama: un grafo completo de siete nodos, mostrando un enlace entre cada par de personas](./images/complete-graph.svg)
+
+### La Ley de Twyman
+
+[La Ley de Twyman en Wikipedia (inglés)](https://en.wikipedia.org/wiki/Twyman%27s_law)
+
+> Cuanto más inusuales o interesantes son los datos, más probable es que sean el resultado de un error de un tipo u otro.
+
+Esta ley sugiere que, cuando hay puntos de datos particularmente inusuales, es más probable que sean el resultado de errores o de manipulación. Por ejemplo, si un conjunto de datos con resultados de salto de longitud de un evento deportivo mostrara un valor máximo de 20 metros (más del doble del récord mundial), es más probable que se deba a un error (como registrar el valor en pies en lugar de en metros) que a un salto inusualmente largo. En este caso también es más probable que los resultados hayan sido manipulados.
+
+Vea también:
+
+- [Estándar de Sagan](#por-hacer)
 
 ### Ley de Wadler
 
@@ -406,9 +824,75 @@ Vea también:
 
 - [La Ley de la Trivialidad](#ley-de-la-trivialidad)
 
+### La Ley de Wheaton
+
+[El Enlace (en inglés)](http://www.wheatonslaw.com/)
+
+[El Día Oficial (en inglés)](https://dontbeadickday.com/)
+
+> No seas un gilipollas.
+>
+> _Wil Wheaton_
+
+Acuñada por Wil Wheaton (Star Trek: La Nueva Generación, The Big Bang Theory), esta ley simple, concisa y poderosa persigue un aumento de la armonía y del respeto dentro de una organización profesional. Puede aplicarse al hablar con compañeros de trabajo, al realizar revisiones de código, al rebatir otros puntos de vista, al hacer crítica y, en general, en la mayoría de las interacciones profesionales que las personas tienen entre sí.
+
 ## Principios
 
 Los Principios son generalmente más propensos a ser pautas relacionadas al diseño.
+
+### Todos los Modelos Están Equivocados (Ley de George Box)
+
+[Todos los Modelos Están Equivocados en Wikipedia (inglés)](https://en.wikipedia.org/wiki/All_models_are_wrong)
+
+> Todos los modelos están equivocados, pero algunos son útiles.
+>
+> _George Box_
+
+Este principio sugiere que todos los modelos de sistemas son defectuosos, pero que, mientras no sean _demasiado_ defectuosos, pueden ser útiles. El principio tiene sus raíces en la estadística, pero se aplica igualmente a los modelos científicos y computacionales.
+
+Un requisito fundamental de la mayoría del software es modelar un sistema de algún tipo. Independientemente de que el sistema modelado sea una red de computadoras, una biblioteca, un grafo de conexiones sociales o cualquier otro tipo de sistema, el diseñador tendrá que decidir el nivel de detalle apropiado del modelo. Un detalle excesivo puede llevar a demasiada complejidad; un detalle insuficiente puede impedir que el modelo sea funcional.
+
+Vea también:
+
+- [Ley de las Abstracciones Permeables](#ley-de-las-abstracciones-permeables)
+
+### La Valla de Chesterton (Chesterton's Fence)
+
+[La Valla de Chesterton en Wikipedia (inglés)](https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence)
+
+> No deberían hacerse reformas hasta que se entienda el razonamiento detrás del estado actual de las cosas.
+
+Este principio es relevante en la ingeniería de software al eliminar deuda técnica. Cada línea de un programa fue escrita originalmente por alguien por alguna razón. La Valla de Chesterton sugiere que debería intentarse comprender por completo el contexto y el significado del código antes de cambiarlo o eliminarlo, incluso si a primera vista parece redundante o incorrecto.
+
+El nombre de este principio proviene de un relato de [G.K. Chesterton](https://es.wikipedia.org/wiki/G._K._Chesterton). Un hombre se encuentra una valla que cruza la carretera por en medio. Se queja al alcalde de que esa valla inútil estorba y pide retirarla. El alcalde pregunta por qué está ahí la valla en primer lugar. Cuando el hombre responde que no lo sabe, el alcalde dice: "Si no conoces su propósito, desde luego no voy a permitir que la retires. Ve a averiguar para qué sirve, y entonces quizá te deje destruirla."
+
+### El Principio de Kerckhoffs
+
+[El Principio de Kerckhoffs en Wikipedia](https://es.wikipedia.org/wiki/Principios_de_Kerckhoffs)
+
+> "...diseña tu sistema asumiendo que tus adversarios lo conocen en detalle."
+>
+> _Formulación del Principio de Kerckhoffs por Steven M. Bellovin_
+
+Este principio de la criptografía fue un axioma creado por el criptógrafo Auguste Kerckhoffs. Estableció que un criptosistema debería ser seguro incluso si todo lo relativo al sistema, salvo la clave, es de conocimiento público. No debe confundirse con la _"seguridad por oscuridad"_.
+
+El estándar de oro para cualquier sistema de custodia de secretos es que los detalles de la implementación deberían distribuirse públicamente, sin sacrificar ni comprometer la seguridad de dicho sistema.
+
+La historia de la criptografía ha mostrado que la discusión y el análisis abiertos de los sistemas criptográficos llevan a sistemas mejores y más seguros — ya que los investigadores pueden poner a prueba y exponer vulnerabilidades potenciales.
+
+- [Máxima de Shannon](#por-hacer)
+
+### El Efecto del Mar Muerto
+
+[El Efecto del Mar Muerto en Bruce F. Webster (en inglés)](http://brucefwebster.com/2008/04/11/the-wetware-crisis-the-dead-sea-effect/)
+
+> "...[L]os ingenieros de TI más talentosos y eficaces son los más propensos a marcharse — a evaporarse... [quienes tienden a] permanecer [son] el 'residuo': los ingenieros de TI menos talentosos y eficaces."
+>
+> _Bruce F. Webster_
+
+El "Efecto del Mar Muerto" sugiere que, en cualquier organización, las habilidades/talento/eficacia de los ingenieros es a menudo inversamente proporcional a su tiempo en la empresa.
+
+Normalmente, a los ingenieros altamente cualificados les resulta fácil encontrar empleo en otros lugares y son los primeros en hacerlo. Los ingenieros con habilidades obsoletas o débiles tenderán a permanecer en la empresa, ya que encontrar empleo en otro lugar resulta difícil. Esto es especialmente pronunciado si han ido ganando subidas salariales durante su tiempo en la empresa, ya que puede ser complicado obtener una remuneración equivalente en otro sitio.
 
 ### El Principio de Dilbert
 
@@ -446,6 +930,42 @@ Este principio es también conocido como: La Regla 80/20, La Ley de los Pocos Vi
 Ejemplos del Mundo-Real:
 
 - En 2002 Microsoft reportó que arreglando el 20% de los errores más reportados, 80% de los errores relacionados y los crashes en Windows y Office habían sido eliminados ([Referencia (en inglés)](https://www.crn.com/news/security/18821726/microsofts-ceo-80-20-rule-applies-to-bugs-not-just-features.htm)).
+
+### El Principio de Shirky
+
+[El Principio de Shirky explicado (en inglés)](https://kk.org/thetechnium/the-shirky-prin/)
+
+> Las instituciones tratarán de preservar el problema del que son la solución.
+>
+> _Clay Shirky_
+
+El Principio de Shirky sugiere que las soluciones complejas — una empresa, una industria o una tecnología — pueden llegar a estar tan centradas en el problema que resuelven que, sin querer, pueden perpetuar el propio problema. Esto puede ser deliberado (una empresa empeñada en encontrar nuevos matices de un problema que justifiquen el desarrollo continuo de una solución) o inadvertido (la incapacidad o falta de voluntad de aceptar o construir una solución que resuelva el problema por completo o que lo haga innecesario).
+
+Relacionado con
+
+- La famosa frase de Upton Sinclair, _"Es difícil lograr que un hombre entienda algo cuando su salario depende de que no lo entienda"_
+- _El Dilema del Innovador_ de Clay Christensen
+
+Vea también:
+
+- [El Principio de Pareto (La Regla 80/20)](#el-principio-de-pareto-la-regla-8020)
+
+### El Loro Estocástico (The Stochastic Parrot)
+
+[Sobre los peligros de los loros estocásticos - Bender, Gebru, et al. (2021) (en inglés)](https://dl.acm.org/doi/10.1145/3442188.3445922)
+
+> Al contrario de lo que puede parecer cuando observamos su salida, un LM es un sistema que une al azar secuencias de formas lingüísticas que ha observado en su inmenso conjunto de datos de entrenamiento, según información probabilística sobre cómo se combinan, pero sin referencia alguna al significado: un loro estocástico.
+>
+> _Emily M. Bender, Timnit Gebru, et al. (2021)_
+
+El término sostiene que los Grandes Modelos de Lenguaje (LLMs) producen secuencias de texto estadísticamente probables a partir de los datos de entrenamiento, sin comprensión genuina. En esencia: una salida que suena segura de sí misma no es evidencia de corrección ni de comprensión.
+
+Los modelos pueden (y de hecho lo hacen) "alucinar" — produciendo salidas que suenan plausibles o afirmando con seguridad cosas demostrablemente erróneas. Esto no devalúa estos modelos, pero sí destaca características importantes que deben tenerse en cuenta al usarlos.
+
+Vea también:
+
+- [La Amarga Lección (The Bitter Lesson)](#la-amarga-leccion-the-bitter-lesson)
+- [Todos los Modelos Están Equivocados (Ley de George Box)](#todos-los-modelos-estan-equivocados-ley-de-george-box)
 
 ### El Principio de Peter
 
@@ -621,6 +1141,47 @@ Vea también:
 
 - [Lista de lectura: Extreme Programming Installed](#lista-de-lectura)
 
+
+### Las Falacias de la Computación Distribuida
+
+[Las Falacias de la Computación Distribuida en Wikipedia](https://es.wikipedia.org/wiki/Falacias_del_c%C3%B3mputo_distribuido)
+
+También conocidas como _Falacias de la Computación en Red_, las Falacias son una lista de conjeturas (o creencias) sobre la computación distribuida que pueden llevar a fallos en el desarrollo de software. Los supuestos son:
+
+- La red es fiable
+- La latencia es cero
+- El ancho de banda es infinito
+- La red es segura
+- La topología no cambia
+- Hay un único administrador
+- El coste de transporte es cero
+- La red es homogénea
+
+Los cuatro primeros puntos fueron listados por [Bill Joy](https://es.wikipedia.org/wiki/Bill_Joy) y [Tom Lyon](https://twitter.com/aka_pugs) alrededor de 1991 y clasificados por primera vez por [James Gosling](https://es.wikipedia.org/wiki/James_Gosling) como las "Falacias de la Computación en Red". [L. Peter Deutsch](https://es.wikipedia.org/wiki/L._Peter_Deutsch) añadió la quinta, sexta y séptima falacias. A finales de los 90, Gosling añadió la octava.
+
+El grupo se inspiró en lo que ocurría en ese momento dentro de [Sun Microsystems](https://es.wikipedia.org/wiki/Sun_Microsystems).
+
+Estas falacias deberían considerarse con cuidado al diseñar código resiliente; asumir cualquiera de ellas puede llevar a una lógica defectuosa que no hace frente a las realidades y complejidades de los sistemas distribuidos.
+
+Vea también:
+
+- [Foraging for the Fallacies of Distributed Computing (Part 1) - Vaidehi Joshi en Medium (en inglés)](https://medium.com/baseds/foraging-for-the-fallacies-of-distributed-computing-part-1-1b35c3b85b53)
+
+### El Principio de la Mínima Sorpresa
+
+[El Principio de la Mínima Sorpresa en Wikipedia](https://es.wikipedia.org/wiki/Principio_de_la_m%C3%ADnima_sorpresa)
+
+> Las personas son parte del sistema. El diseño debería ajustarse a la experiencia, las expectativas y los modelos mentales del usuario.
+>
+> Frans Kaashoek
+
+Este principio propone que los sistemas y las interfaces deberían diseñarse de forma que las características y funcionalidades se descubran con facilidad y se correspondan con las expectativas de los usuarios. Las características que 'sorprenden' a los usuarios deberían desaconsejarse en favor de características que puedan razonarse de forma intuitiva a partir de patrones y prácticas existentes.
+
+Hay muchos ejemplos en las interfaces de usuario, como el gesto de 'tirar hacia abajo' en una aplicación móvil para refrescar el contenido. Otro ejemplo son las herramientas de línea de comandos, donde existen muchos estándares sobre cómo se nombran los parámetros, qué parámetros comunes deberían estar disponibles, etc.
+
+Vea también:
+
+- [Convención sobre Configuración](#por-hacer)
 
 ## Lista de Lectura
 

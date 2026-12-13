@@ -64,6 +64,7 @@
     - [Twyman's law](#twymans-law)
     - [Wadler's Law](#wadlers-law)
     - [Wheaton's Law](#wheatons-law)
+    - [Zawinski's Law](#zawinskis-law)
 - [Principles](#principles)
     - [All Models Are Wrong (George Box's Law)](#all-models-are-wrong-george-boxs-law)
     - [Chesterton's Fence](#chestertons-fence)
@@ -850,6 +851,25 @@ See also:
 > _Wil Wheaton_
 
 Coined by Wil Wheaton (Star Trek: The Next Generation, The Big Bang Theory), this simple, concise, and powerful law aims for an increase in harmony and respect within a professional organization. It can be applied when speaking with coworkers, performing code reviews, countering other points of view, critiquing, and in general, most professional interactions humans have with each other.
+
+### Zawinski's Law
+
+[Zawinski's Law on Wikipedia](https://en.wikipedia.org/wiki/Jamie_Zawinski#Zawinski%27s_Law)
+
+> Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones which can.
+>
+> _Jamie Zawinski_
+
+This law is often read as an observation on 'software bloat': how applications grow over time, often with features that are not needed.
+
+Zawinski later [said](https://twitter.com/jwz/status/1331287160738070528) that his point was about platformization: apps that people "live in" all day are under pressure to do everything. Text editors become IDEs, and then something close to operating systems.
+
+A great real-world example of this effect (or at least people's observations on it) is the old joke that "Emacs is a great operating system, but it's a shame that it is missing a decent text editor".
+
+See also:
+
+- [The Second-System Effect](#the-second-system-effect)
+- [The Unix Philosophy](#the-unix-philosophy)
 
 ## Principles
 

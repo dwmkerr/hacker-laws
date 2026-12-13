@@ -6,12 +6,10 @@ on:
   pull_request:
   workflow_dispatch:
 
-# Permissions to check contents and open PR (release pleases) and update pages.
+# Permissions to check contents and open PR (release pleases).
 permissions:
   contents: write
   pull-requests: write
-  pages: write
-  id-token: write
 
 jobs:
   test-website-build:
@@ -40,30 +38,3 @@ jobs:
         with:
           manifest-file: .github/release-please-manifest.json
           config-file: .github/release-please-config.json
-
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-24.04
-    needs: release
-    if: ${{ needs.release.outputs.released }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Build Website
-        run: |
-          cd .github/website
-          make install
-          make build
-          cp -r build/. '../pages'
-          ls -al "../pages"
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: './.github/pages'
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4

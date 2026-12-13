@@ -862,7 +862,9 @@ Coined by Wil Wheaton (Star Trek: The Next Generation, The Big Bang Theory), thi
 
 This law is often read as an observation on 'software bloat': how applications grow over time, often with features that are not needed.
 
-Zawinski later [said](https://twitter.com/jwz/status/1331287160738070528) that his point was about platformization: apps that people "live in" all day are under pressure to do everything. Text editors become IDEs, and then something close to operating systems. Compare the common joke, whose origin no-one seems to know, that Emacs is a great operating system, lacking only a decent text editor.
+Zawinski later [said](https://twitter.com/jwz/status/1331287160738070528) that his point was about platformization: apps that people "live in" all day are under pressure to do everything. Text editors become IDEs, and then something close to operating systems.
+
+A great real-world example of this effect (or at least people's observations on it) is the old joke that "Emacs is a great operating system, but it's a shame that it is missing a decent text editor".
 
 See also:
 

@@ -40,6 +40,7 @@
     - [Jevons' Paradox](#jevons-paradox)
     - [Input-Process-Output (IPO)](#input-process-output-ipo)
     - [Kernighan's Law](#kernighans-law)
+    - [Kidlin's Law](#kidlins-law)
     - [Koomey's Law](#koomeys-law)
     - [Linus's Law](#linuss-law)
     - [Metcalfe's Law](#metcalfes-law)
@@ -486,6 +487,30 @@ See also:
 - [The KISS Principle](#the-kiss-principle)
 - [The Unix Philosophy](#the-unix-philosophy)
 - [Occam's Razor](#occams-razor)
+
+### Kidlin's Law
+
+[Kidlin's Law on Think Insights](https://thinkinsights.net/consulting/kidlins-law)
+
+> If you write the problem down clearly, then the matter is half solved.
+>
+> (Attributed to 'Kidlin', origin uncertain)
+
+A vague or incomplete idea can long survive in thought or conversation, but it is hard to write a clear description of something without understanding and defining it better. 'Writing the problem down' is thus a procedural way of saying 'define the problem clearly before trying to solve it'. For example, "the site is slow" is an amorphous complaint that can't be intelligently actioned, whereas refining that complaint to "search takes over five seconds for customers with more than 10,000 orders" is a clear problem with a path to investigation. Defining a problem clearly is thus not _all_ of solving it, but it is nearly always a prerequisite.
+
+This can also apply to the manner in which we describe and document digital products during development. A traditional detailed 'functional specification' describes a solution, and so assumes that the problem is understood and that this solution is the right one. Whereas a 'user-story' is, in theory, the articulation of a problem: who has what need, why, and what outcome would be a satisfying solution. Further: [Card, Conversation, Confirmation](https://ronjeffries.com/xprog/articles/expcardconversationconfirmation/), and [Requirements Fixation](https://doi.org/10.1145/2568225.2568235).
+
+A common counterpoint is that some problems only become fully clear once a solution has been attempted. However, this is one of the best arguments for starting with a clear but minimal problem definition, followed quickly by prototyping and iterative delivery.
+
+Also related: the idea for thinking persons in general - and hackers in particular - that "you should write blogs"... "even if you have no readers", as articulated by [Steve Yegge](https://sites.google.com/site/steveyegge2/you-should-write-blogs?pli=1&authuser=0) and [Nathan Marz](https://nathanmarz.com/blog/you-should-blog-even-if-you-have-no-readers.html). By writing habitually rather than just instrumentally, we improve our critical thinking skills over time and incubate ideas which may become meaningful later. 
+
+The origin of Kidlin's Law [is unclear and likely a case of repeat discovery and post-hoc naming](https://www.namedlaws.com/p/kidlins-law). The attribution to 'Kidlin' is said to come from a character in James Clavell novel 'The Snow Tiger', but the idea itself is far older: educator and theorist [John Dewey](https://en.wikiquote.org/wiki/John_Dewey) described it as a familiar saying in _Logic: The Theory of Inquiry_ (1938), while prolific inventor and General Motors head of research Charles F. Kettering is credited with the related maxim: _“A problem well stated is a problem half-solved.”_
+
+See also:
+
+- [The Law of the Instrument](#the-law-of-the-instrument)
+- [YAGNI](#yagni)
+- [The XY Problem](https://en.wikipedia.org/wiki/XY_problem) - asking about an attempted solution, rather than the actual problem
 
 ### Koomey's Law
 

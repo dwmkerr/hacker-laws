@@ -126,7 +126,9 @@ See Also:
 
 > The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time.
 
-A wry reinterpretation of the [Pareto Principle (or 80-20 rule)](#the-pareto-principle-the-8020-rule) that highlights the real-world challenges of completing engineering work. This sentiment is also echoed in [Hofstadter's Law](#hofstadters-law).
+The two figures intentionally add up to 180% of the estimated development time, a humorous observation about schedule overruns rather than a literal estimation formula. The rule is a wry reinterpretation of the [Pareto Principle (or 80-20 rule)](#the-pareto-principle-the-8020-rule) that highlights the real-world challenges of completing engineering work. This sentiment is also echoed in [Hofstadter's Law](#hofstadters-law).
+
+The rule is attributed to Tom Cargill; see [Jon Bentley, Programming Pearls: Bumper-Sticker Computer Science (1985)](https://doi.org/10.1145/4284.315122).
 
 See also:
 
